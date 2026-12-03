@@ -256,8 +256,8 @@
     items.push({
       t: t, box: box, out: box.getAttribute('data-out'),
       cd: box.querySelector('.cd'), btn: box.querySelector('[data-rel-btn]'),
-      d: box.querySelector('[data-u="d"]'), h: box.querySelector('[data-u="h"] b'),
-      m: box.querySelector('[data-u="m"] b'), s: box.querySelector('[data-u="s"] b')
+      d: box.querySelector('[data-u="d"]'), h: box.querySelector('[data-u="h"]'),
+      m: box.querySelector('[data-u="m"]'), s: box.querySelector('[data-u="s"]')
     });
   });
   var eb = document.querySelector('[data-rel-eb]');
@@ -274,12 +274,15 @@
         return;
       }
       pending++;
-      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400);
-      it.h.textContent = pad(Math.floor(s % 86400 / 3600));
-      it.m.textContent = pad(Math.floor(s % 3600 / 60));
-      it.s.textContent = pad(s % 60);
-      it.d.querySelector('b').textContent = pad(d);
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+      it.d.querySelector('b').textContent = d;
+      it.h.querySelector('b').textContent = pad(h);
+      it.m.querySelector('b').textContent = pad(m);
+      it.s.querySelector('b').textContent = pad(s % 60);
+      /* solo se muestran las unidades que faltan: se ocultan las de valor cero que van al principio */
       it.d.hidden = d === 0;
+      it.h.hidden = d === 0 && h === 0;
+      it.m.hidden = d === 0 && h === 0 && m === 0;
     });
     if (!pending) clearInterval(timer);
   }

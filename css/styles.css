@@ -185,3 +185,5 @@ textarea.fld{resize:vertical;overflow:hidden}
 .cdu b{font-family:Jost,system-ui,sans-serif;font-weight:300;font-size:clamp(34px,4.2vw,52px);line-height:1;letter-spacing:.04em;font-variant-numeric:tabular-nums;color:var(--hi)}
 .cdu i{font-style:normal;font-family:Jost,system-ui,sans-serif;font-weight:400;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac)}
 @media(max-width:560px){.cd{gap:16px 22px}.cdu i{letter-spacing:.2em}}
+.rel .rb{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.hero.prev{padding-top:0;padding-bottom:clamp(56px,7vw,96px)}
