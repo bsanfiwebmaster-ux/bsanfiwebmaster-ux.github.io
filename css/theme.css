@@ -1,13 +1,14 @@
 /*
   TEMA DE COLOR (única fuente de colores de la web)
-  Tema actual: portada de Pianofonía (bronce sobre marrón oscuro).
+  Tema actual: portada de Pianofonía Reimaginada (marrón grisáceo con destellos de crema y cobre claro).
+  Tema anterior (Pianofonía, bronce): copia en el historial de versiones, valores: --bg:#1B1714; --ac:#B59681; --ac2:#F2C5A2.
   Con cada lanzamiento nuevo se editan estos valores (ver LEEME.md).
   Reglas: base oscura; texto principal sobre fondo 7:1 o más; textos secundarios 4,5:1 o más; acento 3:1 o más.
 */
 :root{
-  --bg:#1B1714; --panel:#231E1A; --panel2:#26211D; --ph:#2A2420;
-  --tx:#EFE5D8; --tx2:#DDD1C3; --tx3:#D4C8BA; --tx4:#BFB2A3; --tx5:#A99C8D; --tx6:#8E8274; --tx7:#6F655A;
-  --hi:#FFF4E8; --ac:#B59681; --ac2:#F2C5A2; --warn:#E0AE80;
+  --bg:#1A1715; --panel:#221E1C; --panel2:#262220; --ph:#2A2523;
+  --tx:#EEE6DC; --tx2:#DDD3C8; --tx3:#D2C8BC; --tx4:#BCB1A5; --tx5:#A59A8F; --tx6:#8C8177; --tx7:#6E655D;
+  --hi:#FFF6EC; --ac:#B4A090; --ac2:#F0D3B4; --warn:#E2B88C;
   /* mismos colores en R,G,B para transparencias */
-  --bg-rgb:27,23,20; --tx-rgb:239,229,216; --ac-rgb:181,150,129; --ac2-rgb:242,197,162;
+  --bg-rgb:26,23,21; --tx-rgb:238,230,220; --ac-rgb:180,160,144; --ac2-rgb:240,211,180;
 }
